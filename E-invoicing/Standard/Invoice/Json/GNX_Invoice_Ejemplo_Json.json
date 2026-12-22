@@ -1,0 +1,18 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {"SchemaVersion": "1.18/1.11-CX.1", "Modality": "I", "InvoiceIssuerType": "EM"},
+    "Invoices": [{
+      "Parties": {
+        "SellerParty": {"TaxIdentification": {"PersonTypeCode": "J", "ResidenceTypeCode": "R", "TaxIdentificationNumber": "B12345678"}, "LegalEntity": {"CorporateName": "Empresa Vendedora Ejemplo SL", "LegalRegistrationIdentifier": "B12345678", "Address": {"Address": "Calle Ejemplo 10", "PostCode": "28001", "Town": "Madrid", "Province": "Madrid", "CountryCode": "ES"}}},
+        "BuyerParty": {"TaxIdentification": {"PersonTypeCode": "J", "ResidenceTypeCode": "R", "TaxIdentificationNumber": "B87654321"}, "LegalEntity": {"CorporateName": "Empresa Compradora Ejemplo SL", "Address": {"Address": "Avenida Prueba 20", "PostCode": "08001", "Town": "Barcelona", "Province": "Barcelona", "CountryCode": "ES"}}}
+      },
+      "Invoice": [{
+        "InvoiceHeader": {"InvoiceNumber": "FAC-2026-001", "InvoiceDocumentType": "380", "InvoiceDescription": "Servicios de consultoria"},
+        "InvoiceIssueData": {"IssueDate": "2026-12-21", "InvoiceCurrencyCode": "EUR"},
+        "Items": [{"InvoiceLine": {"SequenceNumber": 1, "ItemDescription": "Servicio de consultoria", "Quantity": 2, "UnitOfMeasure": "HUR", "NetUnitPrice": 50, "TotalCost": 100, "TaxesOutputs": [{"Tax": {"TaxTypeCode": "IVA", "TaxRegimeCode": "01", "TaxOperationType": "S", "TaxRate": 21, "TaxableBase": {"TotalAmount": 100}, "TaxAmount": {"TotalAmount": 21}}}]}}],
+        "TaxesOutputs": [{"Tax": {"TaxTypeCode": "IVA", "TaxRegimeCode": "01", "TaxOperationType": "S", "TaxRate": 21, "TaxableBase": {"TotalAmount": 100}, "TaxAmount": {"TotalAmount": 21}}}],
+        "InvoiceTotals": {"TotalNetAmount": 100, "TotalGrossAmount": 100, "TotalTaxOutputs": 21, "InvoiceTotal": 121, "TotalPayableAmount": 121}
+      }]
+    }]
+  }
+}

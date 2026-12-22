@@ -1,0 +1,175 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "F",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ES00000018H"
+            },
+            "PartyIdentification": "00000018H",
+            "LegalEntity": {
+              "CorporateName": "Lucía Martín Ejemplo",
+              "LegalRegistrationIdentifier": "00000018H",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000026",
+              "Address": {
+                "Address": "Avenida de Prueba 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "CX-2026-004",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "InvoiceDescription": "Factura profesional con IVA y retención del 15 %."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Honorarios profesionales",
+                  "Quantity": 8,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 800
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 168
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 800
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Informe técnico",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 200
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 42
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 200
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 1000
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 210
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 1000,
+              "TotalGrossAmount": 1000,
+              "TotalTaxOutputs": 210,
+              "InvoiceTotal": 1210,
+              "TotalPayableAmount": 1060,
+              "TotalTaxesWithheld": 150,
+              "TaxesWithheldDescription": "Retención por actividad profesional"
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ],
+            "TaxesWithheld": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IRPF",
+                  "TaxRate": 15,
+                  "TaxableBase": {
+                    "TotalAmount": 1000
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 150
+                  },
+                  "WithholdingConceptCode": "01"
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

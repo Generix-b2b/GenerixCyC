@@ -1,0 +1,208 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000018",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "F",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ES00000026A"
+            },
+            "PartyIdentification": "00000026A",
+            "LegalEntity": {
+              "CorporateName": "Ana López Ejemplo",
+              "LegalRegistrationIdentifier": "00000026A",
+              "Address": {
+                "Address": "Avenida de Prueba 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "CX-2026-003",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "InvoiceDescription": "Operación con IVA y recargo de equivalencia en dos grupos fiscales."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Artículos tipo general",
+                  "Quantity": 5,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "N",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 200
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 42
+                        },
+                        "EquivalenceSurchargeRate": 5.2,
+                        "EquivalenceSurchargeAmount": {
+                          "TotalAmount": 10.4
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 40,
+                  "TotalCost": 200
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Productos alimentarios",
+                  "Quantity": 10,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "N",
+                        "TaxRate": 10,
+                        "TaxableBase": {
+                          "TotalAmount": 150
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 15
+                        },
+                        "EquivalenceSurchargeRate": 1.4,
+                        "EquivalenceSurchargeAmount": {
+                          "TotalAmount": 2.1
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 15,
+                  "TotalCost": 150
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "N",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 200
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 42
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxTypeCode": "REEQ",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "N",
+                  "TaxRate": 5.2,
+                  "TaxableBase": {
+                    "TotalAmount": 200
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 10.4
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "N",
+                  "TaxRate": 10,
+                  "TaxableBase": {
+                    "TotalAmount": 150
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 15
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxTypeCode": "REEQ",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "N",
+                  "TaxRate": 1.4,
+                  "TaxableBase": {
+                    "TotalAmount": 150
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 2.1
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 350,
+              "TotalGrossAmount": 350,
+              "TotalTaxOutputs": 69.5,
+              "InvoiceTotal": 419.5,
+              "TotalPayableAmount": 419.5
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

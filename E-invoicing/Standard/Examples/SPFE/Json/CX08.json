@@ -1,0 +1,172 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000018",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000026",
+              "Address": {
+                "Address": "Avenida de Prueba 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "CX-R-2026-008",
+              "InvoiceDocumentType": "384",
+              "InvoiceClass": "ORIGINAL",
+              "InvoiceDescription": "Rectificativa por sustitución: se informa de los importes de la factura sustituida.",
+              "Corrective": {
+                "ReasonCode": "R4",
+                "ReasonDescription": "Rectificación de importes",
+                "CorrectionMethod": "S",
+                "CorrectionMethodDescription": "Rectificación por sustitución",
+                "CorrectiveAmounts": {
+                  "GrossAmount": 650,
+                  "TaxAmount": 136.5,
+                  "ChargeAmount": 0
+                },
+                "SingleInvoiceReplacement": true,
+                "InvoiceNumber": "CX-F-2026-103",
+                "InvoiceIssueDate": "2026-11-07"
+              }
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Suministro corregido",
+                  "Quantity": 4,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 600
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 126
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 150,
+                  "TotalCost": 600
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Instalación corregida",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 200
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 42
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 200
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 800
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 168
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 800,
+              "TotalGrossAmount": 800,
+              "TotalTaxOutputs": 168,
+              "InvoiceTotal": 968,
+              "TotalPayableAmount": 968
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

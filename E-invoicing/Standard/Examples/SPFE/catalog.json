@@ -1,0 +1,2730 @@
+{
+ "revision": "catalogo-184-v1",
+ "groups": [
+  {
+   "title_es": "Emisión y copias",
+   "title_en": "Issuing and copies",
+   "guide_es": "Consulta quién expide la factura, en qué calidad y con qué identificación.",
+   "guide_en": "Check who issues the invoice, in what capacity and with which identifiers."
+  },
+  {
+   "title_es": "Rectificaciones",
+   "title_en": "Corrections",
+   "guide_es": "Revisa la factura de origen, el motivo, el método y los importes rectificados.",
+   "guide_en": "Check the original invoice, reason, correction method and adjusted amounts."
+  },
+  {
+   "title_es": "Anticipos y cobros",
+   "title_en": "Advances and payments",
+   "guide_es": "Compara el total facturado, los importes ya cobrados y el saldo pendiente.",
+   "guide_en": "Compare the invoice total, amounts already paid and outstanding balance."
+  },
+  {
+   "title_es": "Fiscalidad de la operación",
+   "title_en": "Transaction taxes",
+   "guide_es": "Compara los impuestos de cada línea con las bases y cuotas del resumen fiscal.",
+   "guide_en": "Compare line taxes with the taxable amounts and tax amounts in the summary."
+  },
+  {
+   "title_es": "Regímenes fiscales",
+   "title_en": "Tax regimes",
+   "guide_es": "Localiza la clave de régimen de las líneas y las menciones fiscales del documento.",
+   "guide_en": "Find each line’s regime code and the tax statements on the invoice."
+  },
+  {
+   "title_es": "Retenciones",
+   "title_en": "Withholding taxes",
+   "guide_es": "Comprueba el concepto y el importe retenido antes de revisar el total a pagar.",
+   "guide_en": "Check the withholding category and amount before reviewing the amount payable."
+  },
+  {
+   "title_es": "Cargos y descuentos",
+   "title_en": "Charges and discounts",
+   "guide_es": "Distingue los ajustes de línea de los que se aplican al conjunto de la factura.",
+   "guide_en": "Distinguish line adjustments from adjustments applied to the whole invoice."
+  },
+  {
+   "title_es": "Inmuebles y documentación",
+   "title_en": "Property and documents",
+   "guide_es": "Revisa las referencias, notas y justificantes que identifican esta operación.",
+   "guide_en": "Review the references, notes and supporting documents identifying this transaction."
+  }
+ ],
+ "descriptions": {
+  "Caso complejo con tres líneas y tres tipos de IVA.": "Three invoice lines with three different VAT rates.",
+  "Combina una prestación sujeta al 21 % y otra exenta.": "Combines a service taxed at 21% with an exempt service.",
+  "Ejemplo técnico con Impuesto Especial sobre la Electricidad e IVA.": "Example with electricity excise duty and VAT.",
+  "Entrega de bienes expedidos fuera del territorio de aplicación del impuesto por el vendedor. Se presupone acreditación aduanera de la salida.": "The seller dispatches the goods outside the tax territory. The example assumes customs evidence of export.",
+  "Factura expedida por un tercero que sustituye varias facturas simplificadas.": "A third party issues one invoice to replace several simplified invoices.",
+  "Factura profesional con IVA y retención del 15 %.": "Professional services invoice with VAT and 15% withholding.",
+  "Factura simplificada cualificada con identificación y domicilio del destinatario y cuota separada.": "A qualified simplified invoice showing the customer’s identification, address and a separate tax amount.",
+  "Incluye 50,00 EUR pagados por cuenta del cliente como suplido.": "Includes EUR 50.00 paid on behalf of the customer.",
+  "Incluye descuento de línea, descuento global y cargo global.": "Includes a line discount, an invoice discount and an invoice charge.",
+  "Operación con IVA y recargo de equivalencia en dos grupos fiscales.": "VAT and an equivalence surcharge apply across two tax groups.",
+  "Operación con inversión del sujeto pasivo.": "Reverse-charge transaction.",
+  "Rectificación por diferencias de dos facturas anteriores.": "Correction for the difference on two earlier invoices.",
+  "Rectificativa por sustitución: se informa de los importes de la factura sustituida.": "The replacement invoice shows the amounts from the invoice it replaces.",
+  "Servicio para el establecimiento permanente español del cliente, con dirección postal en Francia y NIF español.": "Service for the customer’s permanent establishment in Spain, with a postal address in France and a Spanish tax ID.",
+  "Actividad agrícola en régimen general de retención.": "Farming under the general withholding regime.",
+  "Actividad empresarial en estimación objetiva sujeta al 1 %.": "Business activity under objective assessment, subject to 1% withholding.",
+  "Actividad forestal.": "Forestry activity.",
+  "Alquiler de inmueble urbano por una sociedad.": "Urban property let by a company.",
+  "Alquiler de local de negocio sujeto al régimen especial del criterio de caja": "Commercial premises rental under the special cash accounting regime",
+  "Alquiler de local sujeto a retención.": "Rental of premises subject to withholding.",
+  "Anticipo cobrado a cuenta del servicio de instalación": "Advance payment received for the installation service",
+  "Aplicación del anticipo ya facturado en ANT-2026-001": "Deduction of the advance already invoiced under ANT-2026-001",
+  "Aprovechamiento forestal de un monte público.": "Use of timber resources in a public forest.",
+  "Artículos tipo general": "Standard-rated goods",
+  "Asistencia sanitaria de diagnóstico prestada por profesional médico.": "Diagnostic healthcare provided by a medical professional.",
+  "Bien de prueba a tipo cero": "Sample zero-rated item",
+  "Bien de prueba destinado a exportación": "Sample goods for export",
+  "Bonificación sobre el volumen de compras de octubre de 2026": "Rebate on October 2026 purchase volume",
+  "Certificación de obra pública pendiente de devengo": "Public works payment certificate awaiting tax accrual",
+  "Cesión por una sociedad del derecho de explotación de imagen.": "Assignment of image exploitation rights by a company.",
+  "Consultoría sujeta": "Taxable consulting service",
+  "Corrección de un error material de precio en la factura anterior.": "Correction of a pricing error on the previous invoice.",
+  "Corrección servicio tipo general": "Correction of a standard-rated service",
+  "Derechos de propiedad intelectual percibidos por quien no es el autor, al tipo general.": "Intellectual property income received by someone other than the author, at the standard rate.",
+  "Descuento posterior pactado sobre la operación original (art. 80.Uno LIVA).": "Subsequent discount agreed on the original transaction (art. 80.Uno LIVA).",
+  "Ejecución de obra de rehabilitación de un edificio para el empresario promotor": "Building refurbishment work for the developer",
+  "Embalaje para exportación": "Export packaging",
+  "Energía consumida": "Energy consumed",
+  "Equipos destinados a exportación": "Equipment intended for export",
+  "Formación exenta": "Exempt training",
+  "Gestión administrativa": "Administrative services",
+  "Honorarios profesionales": "Professional fees",
+  "Informe técnico": "Technical report",
+  "Instalación corregida": "Corrected installation",
+  "Instalación terminada, precio total contratado": "Completed installation at the total contract price",
+  "Licencia anual": "Annual licence",
+  "Maquinaria nueva para inversión inicial en establecimiento canario.": "New machinery for an initial investment in a Canary Islands establishment.",
+  "Mediación en nombre y por cuenta ajena en una entrega exenta de oro de inversión.": "Intermediation in the name and on behalf of another party in an exempt supply of investment gold.",
+  "Prestación sanitaria de prueba": "Sample healthcare service",
+  "Productos alimentarios": "Food products",
+  "Publicaciones técnicas": "Technical publications",
+  "Rectificación del precio del transporte de viajeros": "Correction of the passenger transport price",
+  "Reducción por crédito parcialmente incobrable tras el plazo aplicable y reclamación acreditada (art. 80.Cuatro LIVA).": "Reduction for a partly uncollectible debt after the applicable period and a documented claim (art. 80.Cuatro LIVA).",
+  "Reducción por la parte impagada anterior a la declaración de concurso (art. 80.Tres LIVA).": "Reduction for the unpaid amount predating the insolvency declaration (art. 80.Tres LIVA).",
+  "Resolución y abono total de la operación original": "Cancellation and full credit for the original transaction",
+  "Retribución de administrador percibida por una persona jurídica.": "Director’s remuneration received by a legal entity.",
+  "Segunda certificación de trabajos de rehabilitación en el mismo contrato": "Second progress certificate for refurbishment under the same contract",
+  "Servicio de mantenimiento": "Maintenance service",
+  "Servicio de mantenimiento del 18 de noviembre de 2026": "Maintenance service on 18 November 2026",
+  "Servicio de mantenimiento del 3 de noviembre de 2026": "Maintenance service on 3 November 2026",
+  "Servicios acumulados": "Accumulated services",
+  "Servicios de consultoría": "Consulting services",
+  "Soporte ampliado": "Extended support",
+  "Suministro corregido": "Corrected supply",
+  "Suministros acumulados": "Accumulated supplies",
+  "Tramitación documental": "Document processing",
+  "Transporte de viajeros y sus equipajes": "Transport of passengers and their luggage",
+  "Transporte internacional": "International transport",
+  "Venta al por menor de material de oficina": "Retail sale of office supplies",
+  "Venta de artículos de papelería para su reventa sin transformación.": "Sale of stationery for resale without processing.",
+  "Venta de mercancía de un comerciante minorista acogido al régimen especial canario.": "Sale of goods by a retailer under the Canary Islands special regime.",
+  "Operación de ensayo de mapeo IVA / 06": "Mapping example VAT / 06",
+  "Operación de ensayo de mapeo IVA / 05": "Mapping example VAT / 05",
+  "Operación de ensayo de mapeo IVA / 03": "Mapping example VAT / 03",
+  "Operación de prueba con retención: 01": "Withholding example 01",
+  "Operación de ensayo de mapeo IVA / 01 - Servicio mensual de mantenimiento preventivo.": "Mapping example VAT / 01 — Monthly preventive maintenance service.",
+  "Operación de ensayo de mapeo IVA / 04": "Mapping example VAT / 04",
+  "Operación de ensayo de mapeo IVA / 07": "Mapping example VAT / 07",
+  "Operación de ensayo de mapeo IVA / 08": "Mapping example VAT / 08",
+  "Operación de ensayo de mapeo IVA / 09": "Mapping example VAT / 09",
+  "Operación de ensayo de mapeo IVA / 11": "Mapping example VAT / 11",
+  "Operación de ensayo de mapeo IVA / 15": "Mapping example VAT / 15",
+  "Operación de ensayo de mapeo IGIC / 01": "Mapping example IGIC / 01",
+  "Operación de ensayo de mapeo IGIC / 03": "Mapping example IGIC / 03",
+  "Operación de ensayo de mapeo IGIC / 05": "Mapping example IGIC / 05",
+  "Operación de ensayo de mapeo IGIC / 06": "Mapping example IGIC / 06",
+  "Operación de ensayo de mapeo IGIC / 07": "Mapping example IGIC / 07",
+  "Operación de ensayo de mapeo IGIC / 08": "Mapping example IGIC / 08",
+  "Operación de ensayo de mapeo IGIC / 09": "Mapping example IGIC / 09",
+  "Operación de ensayo de mapeo IGIC / 11": "Mapping example IGIC / 11",
+  "Operación de ensayo de mapeo IGIC / 15": "Mapping example IGIC / 15",
+  "Operación de ensayo de mapeo IGIC / 18": "Mapping example IGIC / 18",
+  "Operación de ensayo de mapeo IPSI / 01": "Mapping example IPSI / 01",
+  "Operación de ensayo de mapeo IPSI / 08": "Mapping example IPSI / 08",
+  "Operación de ensayo de mapeo IPSI / 11": "Mapping example IPSI / 11",
+  "Operación de ensayo de mapeo IPSI / 20": "Mapping example IPSI / 20",
+  "Operación de prueba con retención: 11": "Withholding example 11"
+ },
+ "cases": [
+  {
+   "id": "C001",
+   "orig": "C001_01_ordinaria",
+   "title_es": "Factura ordinaria de servicios",
+   "title_en": "Standard service invoice",
+   "g": 0,
+   "meta": [
+    "F-2026-014",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C001.json",
+   "xcbl": "xcbl/C001.xcbl.xml"
+  },
+  {
+   "id": "C002",
+   "orig": "C002_02_tercero",
+   "title_es": "Factura expedida por un tercero",
+   "title_en": "Invoice issued by a third party",
+   "g": 0,
+   "meta": [
+    "TE-2026-002",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C002.json",
+   "xcbl": "xcbl/C002.xcbl.xml"
+  },
+  {
+   "id": "C003",
+   "orig": "C003_03_copia",
+   "title_es": "Copia de una factura ordinaria",
+   "title_en": "Copy of a standard invoice",
+   "g": 0,
+   "meta": [
+    "F-2026-014",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C003.json",
+   "xcbl": "xcbl/C003.xcbl.xml"
+  },
+  {
+   "id": "C004",
+   "orig": "C004_04_rect_diferencias",
+   "title_es": "Rectificación por diferencias",
+   "title_en": "Correction for the difference",
+   "g": 1,
+   "meta": [
+    "R-2026-004",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C004.json",
+   "xcbl": "xcbl/C004.xcbl.xml"
+  },
+  {
+   "id": "C005",
+   "orig": "C005_05_rect_sustitucion",
+   "title_es": "Rectificación por sustitución",
+   "title_en": "Correction by replacement",
+   "g": 1,
+   "meta": [
+    "R-LAB-005",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C005.json",
+   "xcbl": "xcbl/C005.xcbl.xml"
+  },
+  {
+   "id": "C006",
+   "orig": "C006_06_canje",
+   "title_es": "Canje de factura simplificada",
+   "title_en": "Replacement of a simplified invoice",
+   "g": 0,
+   "meta": [
+    "C-LAB-006",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C006.json",
+   "xcbl": "xcbl/C006.xcbl.xml"
+  },
+  {
+   "id": "C007",
+   "orig": "C007_07_autofactura",
+   "title_es": "Autofactura emitida por el cliente",
+   "title_en": "Self-billing by the customer",
+   "g": 0,
+   "meta": [
+    "AF-2026-009",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C007.json",
+   "xcbl": "xcbl/C007.xcbl.xml"
+  },
+  {
+   "id": "C008",
+   "orig": "C008_08_rect_destinatario_i",
+   "title_es": "Autofactura rectificativa por diferencias",
+   "title_en": "Self-billed correction for the difference",
+   "g": 1,
+   "meta": [
+    "RAF-LAB-008",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C008.json",
+   "xcbl": "xcbl/C008.xcbl.xml"
+  },
+  {
+   "id": "C009",
+   "orig": "C009_09_rect_destinatario_s",
+   "title_es": "Autofactura rectificativa por sustitución",
+   "title_en": "Replacement self-billed invoice",
+   "g": 1,
+   "meta": [
+    "RAF-LAB-009",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C009.json",
+   "xcbl": "xcbl/C009.xcbl.xml"
+  },
+  {
+   "id": "C010",
+   "orig": "C010_10_rect_iva_combinado",
+   "title_es": "Rectificación del IVA por diferencias",
+   "title_en": "VAT correction for the difference",
+   "g": 1,
+   "meta": [
+    "R-LAB-010",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C010.json",
+   "xcbl": "xcbl/C010.xcbl.xml"
+  },
+  {
+   "id": "C011",
+   "orig": "C011_11_iva",
+   "title_es": "Factura en dólares con IVA en euros",
+   "title_en": "Dollar invoice with VAT in euros",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-011",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C011.json",
+   "xcbl": "xcbl/C011.xcbl.xml"
+  },
+  {
+   "id": "C012",
+   "orig": "C012_11_igic",
+   "title_es": "Factura con IGIC de Canarias",
+   "title_en": "Invoice with Canary Islands IGIC",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-012",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C012.json",
+   "xcbl": "xcbl/C012.xcbl.xml"
+  },
+  {
+   "id": "C013",
+   "orig": "C013_11_ipsi",
+   "title_es": "Factura con IPSI de Ceuta o Melilla",
+   "title_en": "Invoice with Ceuta or Melilla IPSI",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-013",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C013.json",
+   "xcbl": "xcbl/C013.xcbl.xml"
+  },
+  {
+   "id": "C014",
+   "orig": "C014_12_categoria_s",
+   "title_es": "IVA a tipo ordinario (S)",
+   "title_en": "Standard-rated VAT (S)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-014",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C014.json",
+   "xcbl": "xcbl/C014.xcbl.xml"
+  },
+  {
+   "id": "C015",
+   "orig": "C015_12_categoria_z",
+   "title_es": "IVA a tipo cero (Z)",
+   "title_en": "Zero-rated VAT (Z)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-015",
+    "Proveedor Ejemplo SL",
+    "Ayuntamiento de Ejemplo"
+   ],
+   "json": "Json/C015.json",
+   "xcbl": "xcbl/C015.xcbl.xml"
+  },
+  {
+   "id": "C016",
+   "orig": "C016_12_categoria_e",
+   "title_es": "Prestación sanitaria exenta (E)",
+   "title_en": "Exempt healthcare service (E)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-016",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C016.json",
+   "xcbl": "xcbl/C016.xcbl.xml"
+  },
+  {
+   "id": "C017",
+   "orig": "C017_12_categoria_ae",
+   "title_es": "Inversión del sujeto pasivo (AE)",
+   "title_en": "Reverse charge (AE)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-017",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C017.json",
+   "xcbl": "xcbl/C017.xcbl.xml"
+  },
+  {
+   "id": "C018",
+   "orig": "C018_12_categoria_o",
+   "title_es": "Operación no sujeta (O)",
+   "title_en": "Outside the scope of tax (O)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-018",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C018.json",
+   "xcbl": "xcbl/C018.xcbl.xml"
+  },
+  {
+   "id": "C019",
+   "orig": "C019_12_categoria_g",
+   "title_es": "Exportación de bienes (G)",
+   "title_en": "Export of goods (G)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-019",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C019.json",
+   "xcbl": "xcbl/C019.xcbl.xml"
+  },
+  {
+   "id": "C020",
+   "orig": "C020_12_categoria_l",
+   "title_es": "Operación con IGIC (L)",
+   "title_en": "Transaction with IGIC (L)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-020",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C020.json",
+   "xcbl": "xcbl/C020.xcbl.xml"
+  },
+  {
+   "id": "C021",
+   "orig": "C021_12_categoria_m",
+   "title_es": "Operación con IPSI (M)",
+   "title_en": "Transaction with IPSI (M)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-021",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C021.json",
+   "xcbl": "xcbl/C021.xcbl.xml"
+  },
+  {
+   "id": "C022",
+   "orig": "C022_12_categoria_n",
+   "title_es": "IVA con categoría N y régimen 06",
+   "title_en": "VAT with category N and regime 06",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-022",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C022.json",
+   "xcbl": "xcbl/C022.xcbl.xml"
+  },
+  {
+   "id": "C023",
+   "orig": "C023_12_categoria_d",
+   "title_es": "Agencias de viajes (D)",
+   "title_en": "Travel agencies (D)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-023",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C023.json",
+   "xcbl": "xcbl/C023.xcbl.xml"
+  },
+  {
+   "id": "C024",
+   "orig": "C024_12_categoria_f",
+   "title_es": "Bienes usados (F)",
+   "title_en": "Second-hand goods (F)",
+   "g": 3,
+   "meta": [
+    "GNX-LAB-024",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C024.json",
+   "xcbl": "xcbl/C024.xcbl.xml"
+  },
+  {
+   "id": "C025",
+   "orig": "C025_13_recargo",
+   "title_es": "Recargo de equivalencia en una venta",
+   "title_en": "Equivalence surcharge on a sale",
+   "g": 3,
+   "meta": [
+    "RE-2026-001",
+    "Proveedor Ejemplo SL",
+    "Ana López Ejemplo"
+   ],
+   "json": "Json/C025.json",
+   "xcbl": "xcbl/C025.xcbl.xml"
+  },
+  {
+   "id": "C026",
+   "orig": "C026_14_rect_recargo",
+   "title_es": "Rectificación del recargo de equivalencia",
+   "title_en": "Correction of the equivalence surcharge",
+   "g": 3,
+   "meta": [
+    "R-LAB-026",
+    "Proveedor Ejemplo SL",
+    "Ana López Ejemplo"
+   ],
+   "json": "Json/C026.json",
+   "xcbl": "xcbl/C026.xcbl.xml"
+  },
+  {
+   "id": "C027",
+   "orig": "C027_15_retencion",
+   "title_es": "Servicios profesionales con retención",
+   "title_en": "Professional services with withholding",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-027",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C027.json",
+   "xcbl": "xcbl/C027.xcbl.xml"
+  },
+  {
+   "id": "C028",
+   "orig": "C028_16_iee_linea",
+   "title_es": "Impuesto eléctrico en una línea",
+   "title_en": "Electricity tax on a line",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-028",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C028.json",
+   "xcbl": "xcbl/C028.xcbl.xml"
+  },
+  {
+   "id": "C029",
+   "orig": "C029_16_iee_documento",
+   "title_es": "Impuesto eléctrico en el total",
+   "title_en": "Electricity tax at invoice level",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-029",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C029.json",
+   "xcbl": "xcbl/C029.xcbl.xml"
+  },
+  {
+   "id": "C030",
+   "orig": "C030_17_terceros_iedmt",
+   "title_es": "Impuesto de matriculación por cuenta de terceros",
+   "title_en": "Vehicle registration tax on behalf of a third party",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-030",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C030.json",
+   "xcbl": "xcbl/C030.xcbl.xml"
+  },
+  {
+   "id": "C031",
+   "orig": "C031_17_terceros_otros",
+   "title_es": "Tasa cobrada por cuenta de terceros",
+   "title_en": "Fee collected on behalf of a third party",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-031",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C031.json",
+   "xcbl": "xcbl/C031.xcbl.xml"
+  },
+  {
+   "id": "C032",
+   "orig": "C032_17_terceros_supl",
+   "title_es": "Suplido por cuenta del cliente",
+   "title_en": "Expense paid on behalf of the customer",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-032",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C032.json",
+   "xcbl": "xcbl/C032.xcbl.xml"
+  },
+  {
+   "id": "C033",
+   "orig": "C033_17_terceros_mino",
+   "title_es": "Minoración por cuenta de terceros",
+   "title_en": "Deduction on behalf of a third party",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-033",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C033.json",
+   "xcbl": "xcbl/C033.xcbl.xml"
+  },
+  {
+   "id": "C034",
+   "orig": "C034_17_terceros_rete",
+   "title_es": "Retención por actividad profesional",
+   "title_en": "Withholding on professional income",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-034",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C034.json",
+   "xcbl": "xcbl/C034.xcbl.xml"
+  },
+  {
+   "id": "C035",
+   "orig": "C035_c_l2a_r1",
+   "title_es": "Rectificación por diferencias (R1)",
+   "title_en": "Correction for the difference (R1)",
+   "g": 1,
+   "meta": [
+    "R-LAB-035",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C035.json",
+   "xcbl": "xcbl/C035.xcbl.xml"
+  },
+  {
+   "id": "C036",
+   "orig": "C036_c_l2a_r2",
+   "title_es": "Concurso del cliente por diferencias (R2)",
+   "title_en": "Customer insolvency correction (R2, difference)",
+   "g": 1,
+   "meta": [
+    "R-LAB-036",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C036.json",
+   "xcbl": "xcbl/C036.xcbl.xml"
+  },
+  {
+   "id": "C037",
+   "orig": "C037_c_l2a_r3",
+   "title_es": "Crédito incobrable por diferencias (R3)",
+   "title_en": "Bad debt correction (R3, difference)",
+   "g": 1,
+   "meta": [
+    "R-LAB-037",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C037.json",
+   "xcbl": "xcbl/C037.xcbl.xml"
+  },
+  {
+   "id": "C038",
+   "orig": "C038_c_l2a_r4",
+   "title_es": "Otros motivos por diferencias (R4)",
+   "title_en": "Other corrections for the difference (R4)",
+   "g": 1,
+   "meta": [
+    "R-LAB-038",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C038.json",
+   "xcbl": "xcbl/C038.xcbl.xml"
+  },
+  {
+   "id": "C039",
+   "orig": "C039_c_l3a_01",
+   "title_es": "IVA 01 · Régimen general",
+   "title_en": "VAT 01 · General regime",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-039",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C039.json",
+   "xcbl": "xcbl/C039.xcbl.xml"
+  },
+  {
+   "id": "C040",
+   "orig": "C040_c_l3a_02",
+   "title_es": "IVA 02 · Exportación",
+   "title_en": "VAT 02 · Export",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-040",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C040.json",
+   "xcbl": "xcbl/C040.xcbl.xml"
+  },
+  {
+   "id": "C041",
+   "orig": "C041_c_l3a_03",
+   "title_es": "IVA 03 · Bienes usados",
+   "title_en": "VAT 03 · Second-hand goods",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-041",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C041.json",
+   "xcbl": "xcbl/C041.xcbl.xml"
+  },
+  {
+   "id": "C042",
+   "orig": "C042_c_l3a_04",
+   "title_es": "IVA 04 · Oro de inversión",
+   "title_en": "VAT 04 · Investment gold",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-042",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C042.json",
+   "xcbl": "xcbl/C042.xcbl.xml"
+  },
+  {
+   "id": "C043",
+   "orig": "C043_c_l3a_05",
+   "title_es": "IVA 05 · Agencias de viajes",
+   "title_en": "VAT 05 · Travel agencies",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-043",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C043.json",
+   "xcbl": "xcbl/C043.xcbl.xml"
+  },
+  {
+   "id": "C044",
+   "orig": "C044_c_l3a_06",
+   "title_es": "IVA 06 · Operación de categoría N",
+   "title_en": "VAT 06 · Category N transaction",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-044",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C044.json",
+   "xcbl": "xcbl/C044.xcbl.xml"
+  },
+  {
+   "id": "C045",
+   "orig": "C045_c_l3a_07",
+   "title_es": "IVA 07 · Criterio de caja",
+   "title_en": "VAT 07 · Cash accounting",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-045",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C045.json",
+   "xcbl": "xcbl/C045.xcbl.xml"
+  },
+  {
+   "id": "C046",
+   "orig": "C046_c_l3a_08",
+   "title_es": "IVA 08 · Operación no sujeta",
+   "title_en": "VAT 08 · Outside the scope of tax",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-046",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C046.json",
+   "xcbl": "xcbl/C046.xcbl.xml"
+  },
+  {
+   "id": "C047",
+   "orig": "C047_c_l3a_09",
+   "title_es": "IVA 09 · Mediación de agencia de viajes",
+   "title_en": "VAT 09 · Travel agency acting as intermediary",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-047",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C047.json",
+   "xcbl": "xcbl/C047.xcbl.xml"
+  },
+  {
+   "id": "C048",
+   "orig": "C048_c_l3a_11",
+   "title_es": "IVA 11 · Arrendamiento de local",
+   "title_en": "VAT 11 · Commercial property rental",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-048",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C048.json",
+   "xcbl": "xcbl/C048.xcbl.xml"
+  },
+  {
+   "id": "C049",
+   "orig": "C049_c_l3a_14",
+   "title_es": "IVA 14 · Obra pública pendiente de devengo",
+   "title_en": "VAT 14 · Public works awaiting tax accrual",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-049",
+    "Proveedor Ejemplo SL",
+    "Ayuntamiento de Ejemplo"
+   ],
+   "json": "Json/C049.json",
+   "xcbl": "xcbl/C049.xcbl.xml"
+  },
+  {
+   "id": "C050",
+   "orig": "C050_c_l3a_15",
+   "title_es": "IVA 15 · Impuesto pendiente de devengo",
+   "title_en": "VAT 15 · Tax pending accrual",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-050",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C050.json",
+   "xcbl": "xcbl/C050.xcbl.xml"
+  },
+  {
+   "id": "C051",
+   "orig": "C051_c_l3b_01",
+   "title_es": "IGIC 01 · Régimen general",
+   "title_en": "IGIC 01 · General regime",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-051",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C051.json",
+   "xcbl": "xcbl/C051.xcbl.xml"
+  },
+  {
+   "id": "C052",
+   "orig": "C052_c_l3b_02",
+   "title_es": "IGIC 02 · Exportación",
+   "title_en": "IGIC 02 · Export",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-052",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C052.json",
+   "xcbl": "xcbl/C052.xcbl.xml"
+  },
+  {
+   "id": "C053",
+   "orig": "C053_c_l3b_03",
+   "title_es": "IGIC 03 · Bienes usados",
+   "title_en": "IGIC 03 · Second-hand goods",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-053",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C053.json",
+   "xcbl": "xcbl/C053.xcbl.xml"
+  },
+  {
+   "id": "C054",
+   "orig": "C054_c_l3b_04",
+   "title_es": "IGIC 04 · Oro de inversión",
+   "title_en": "IGIC 04 · Investment gold",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-054",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C054.json",
+   "xcbl": "xcbl/C054.xcbl.xml"
+  },
+  {
+   "id": "C055",
+   "orig": "C055_c_l3b_05",
+   "title_es": "IGIC 05 · Agencias de viajes",
+   "title_en": "IGIC 05 · Travel agencies",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-055",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C055.json",
+   "xcbl": "xcbl/C055.xcbl.xml"
+  },
+  {
+   "id": "C056",
+   "orig": "C056_c_l3b_06",
+   "title_es": "IGIC 06 · Operación de categoría N",
+   "title_en": "IGIC 06 · Category N transaction",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-056",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C056.json",
+   "xcbl": "xcbl/C056.xcbl.xml"
+  },
+  {
+   "id": "C057",
+   "orig": "C057_c_l3b_07",
+   "title_es": "IGIC 07 · Criterio de caja",
+   "title_en": "IGIC 07 · Cash accounting",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-057",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C057.json",
+   "xcbl": "xcbl/C057.xcbl.xml"
+  },
+  {
+   "id": "C058",
+   "orig": "C058_c_l3b_08",
+   "title_es": "IGIC 08 · Operación no sujeta",
+   "title_en": "IGIC 08 · Outside the scope of tax",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-058",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C058.json",
+   "xcbl": "xcbl/C058.xcbl.xml"
+  },
+  {
+   "id": "C059",
+   "orig": "C059_c_l3b_09",
+   "title_es": "IGIC 09 · Mediación de agencia de viajes",
+   "title_en": "IGIC 09 · Travel agency acting as intermediary",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-059",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C059.json",
+   "xcbl": "xcbl/C059.xcbl.xml"
+  },
+  {
+   "id": "C060",
+   "orig": "C060_c_l3b_11",
+   "title_es": "IGIC 11 · Arrendamiento de local",
+   "title_en": "IGIC 11 · Commercial property rental",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-060",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C060.json",
+   "xcbl": "xcbl/C060.xcbl.xml"
+  },
+  {
+   "id": "C061",
+   "orig": "C061_c_l3b_14",
+   "title_es": "IGIC 14 · Obra pública pendiente de devengo",
+   "title_en": "IGIC 14 · Public works awaiting tax accrual",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-061",
+    "Proveedor Ejemplo SL",
+    "Ayuntamiento de Ejemplo"
+   ],
+   "json": "Json/C061.json",
+   "xcbl": "xcbl/C061.xcbl.xml"
+  },
+  {
+   "id": "C062",
+   "orig": "C062_c_l3b_15",
+   "title_es": "IGIC 15 · Impuesto pendiente de devengo",
+   "title_en": "IGIC 15 · Tax pending accrual",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-062",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C062.json",
+   "xcbl": "xcbl/C062.xcbl.xml"
+  },
+  {
+   "id": "C063",
+   "orig": "C063_c_l3b_17",
+   "title_es": "IGIC 17 · Comerciante minorista",
+   "title_en": "IGIC 17 · Retail trader",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-063",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C063.json",
+   "xcbl": "xcbl/C063.xcbl.xml"
+  },
+  {
+   "id": "C064",
+   "orig": "C064_c_l3b_18",
+   "title_es": "IGIC 18 · Pequeño empresario o profesional",
+   "title_en": "IGIC 18 · Small business or professional",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-064",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C064.json",
+   "xcbl": "xcbl/C064.xcbl.xml"
+  },
+  {
+   "id": "C065",
+   "orig": "C065_c_l3b_19",
+   "title_es": "IGIC 19 · Inversión inicial en Canarias",
+   "title_en": "IGIC 19 · Initial investment in the Canary Islands",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-065",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C065.json",
+   "xcbl": "xcbl/C065.xcbl.xml"
+  },
+  {
+   "id": "C066",
+   "orig": "C066_c_l3c_01",
+   "title_es": "IPSI 01 · Régimen general",
+   "title_en": "IPSI 01 · General regime",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-066",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C066.json",
+   "xcbl": "xcbl/C066.xcbl.xml"
+  },
+  {
+   "id": "C067",
+   "orig": "C067_c_l3c_08",
+   "title_es": "IPSI 08 · Operación no sujeta",
+   "title_en": "IPSI 08 · Outside the scope of tax",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-067",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C067.json",
+   "xcbl": "xcbl/C067.xcbl.xml"
+  },
+  {
+   "id": "C068",
+   "orig": "C068_c_l3c_11",
+   "title_es": "IPSI 11 · Arrendamiento de local",
+   "title_en": "IPSI 11 · Commercial property rental",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-068",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C068.json",
+   "xcbl": "xcbl/C068.xcbl.xml"
+  },
+  {
+   "id": "C069",
+   "orig": "C069_c_l3c_19",
+   "title_es": "IPSI 19 · Asistencia sanitaria exenta en Ceuta",
+   "title_en": "IPSI 19 · Exempt healthcare in Ceuta",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-069",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C069.json",
+   "xcbl": "xcbl/C069.xcbl.xml"
+  },
+  {
+   "id": "C070",
+   "orig": "C070_c_l3c_20",
+   "title_es": "IPSI 20 · Régimen simplificado",
+   "title_en": "IPSI 20 · Simplified regime",
+   "g": 4,
+   "meta": [
+    "GNX-LAB-070",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C070.json",
+   "xcbl": "xcbl/C070.xcbl.xml"
+  },
+  {
+   "id": "C071",
+   "orig": "C071_c_l5_01",
+   "title_es": "Retención · Servicios profesionales",
+   "title_en": "Withholding · Professional services",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-071",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C071.json",
+   "xcbl": "xcbl/C071.xcbl.xml"
+  },
+  {
+   "id": "C072",
+   "orig": "C072_c_l5_02",
+   "title_es": "Retención · Actividad agrícola y ganadera",
+   "title_en": "Withholding · Farming and livestock",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-072",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C072.json",
+   "xcbl": "xcbl/C072.xcbl.xml"
+  },
+  {
+   "id": "C073",
+   "orig": "C073_c_l5_03",
+   "title_es": "Retención · Actividad forestal",
+   "title_en": "Withholding · Forestry",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-073",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C073.json",
+   "xcbl": "xcbl/C073.xcbl.xml"
+  },
+  {
+   "id": "C074",
+   "orig": "C074_c_l5_04",
+   "title_es": "Retención · Actividad empresarial en estimación objetiva",
+   "title_en": "Withholding · Business under objective assessment",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-074",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C074.json",
+   "xcbl": "xcbl/C074.xcbl.xml"
+  },
+  {
+   "id": "C075",
+   "orig": "C075_c_l5_05",
+   "title_es": "Retención · Aprovechamiento de montes públicos",
+   "title_en": "Withholding · Use of public forests",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-075",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C075.json",
+   "xcbl": "xcbl/C075.xcbl.xml"
+  },
+  {
+   "id": "C076",
+   "orig": "C076_c_l5_06",
+   "title_es": "Retención · Alquiler de local sujeto a retención",
+   "title_en": "Withholding · Business premises rental",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-076",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C076.json",
+   "xcbl": "xcbl/C076.xcbl.xml"
+  },
+  {
+   "id": "C077",
+   "orig": "C077_c_l5_07",
+   "title_es": "Retención · Derechos de propiedad intelectual",
+   "title_en": "Withholding · Intellectual property rights",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-077",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C077.json",
+   "xcbl": "xcbl/C077.xcbl.xml"
+  },
+  {
+   "id": "C078",
+   "orig": "C078_c_l5_08",
+   "title_es": "Retención · Retribución de administrador societario",
+   "title_en": "Withholding · Corporate director remuneration",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-078",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C078.json",
+   "xcbl": "xcbl/C078.xcbl.xml"
+  },
+  {
+   "id": "C079",
+   "orig": "C079_c_l5_09",
+   "title_es": "Retención · Cesión de derechos de imagen",
+   "title_en": "Withholding · Assignment of image rights",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-079",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C079.json",
+   "xcbl": "xcbl/C079.xcbl.xml"
+  },
+  {
+   "id": "C080",
+   "orig": "C080_c_l5_10",
+   "title_es": "Retención · Alquiler de inmueble por una sociedad",
+   "title_en": "Withholding · Property let by a company",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-080",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C080.json",
+   "xcbl": "xcbl/C080.xcbl.xml"
+  },
+  {
+   "id": "C081",
+   "orig": "C081_c_l5_11",
+   "title_es": "Retención · Otros rendimientos con retención",
+   "title_en": "Withholding · Other income subject to withholding",
+   "g": 5,
+   "meta": [
+    "GNX-LAB-081",
+    "Lucía Martín Ejemplo",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C081.json",
+   "xcbl": "xcbl/C081.xcbl.xml"
+  },
+  {
+   "id": "C082",
+   "orig": "C082_c_l6_01",
+   "title_es": "Referencia catastral del inmueble (01)",
+   "title_en": "Property cadastral reference (01)",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-082",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C082.json",
+   "xcbl": "xcbl/C082.xcbl.xml"
+  },
+  {
+   "id": "C083",
+   "orig": "C083_c_l6_02",
+   "title_es": "Referencia catastral del inmueble (02)",
+   "title_en": "Property cadastral reference (02)",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-083",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C083.json",
+   "xcbl": "xcbl/C083.xcbl.xml"
+  },
+  {
+   "id": "C084",
+   "orig": "C084_c_l6_04",
+   "title_es": "Inmueble sin referencia catastral informada (04)",
+   "title_en": "Property without a cadastral reference (04)",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-084",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C084.json",
+   "xcbl": "xcbl/C084.xcbl.xml"
+  },
+  {
+   "id": "C085",
+   "orig": "C085_c_l9_ieh_linea",
+   "title_es": "Cargo de línea · Hidrocarburos",
+   "title_en": "Line charge · Hydrocarbons",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-085",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C085.json",
+   "xcbl": "xcbl/C085.xcbl.xml"
+  },
+  {
+   "id": "C086",
+   "orig": "C086_c_l9_ieh_documento",
+   "title_es": "Cargo de factura · Hidrocarburos",
+   "title_en": "Invoice charge · Hydrocarbons",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-086",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C086.json",
+   "xcbl": "xcbl/C086.xcbl.xml"
+  },
+  {
+   "id": "C087",
+   "orig": "C087_c_l9_iece_linea",
+   "title_es": "Cargo de línea · Cerveza",
+   "title_en": "Line charge · Beer",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-087",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C087.json",
+   "xcbl": "xcbl/C087.xcbl.xml"
+  },
+  {
+   "id": "C088",
+   "orig": "C088_c_l9_iece_documento",
+   "title_es": "Cargo de factura · Cerveza",
+   "title_en": "Invoice charge · Beer",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-088",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C088.json",
+   "xcbl": "xcbl/C088.xcbl.xml"
+  },
+  {
+   "id": "C089",
+   "orig": "C089_c_l9_iepi_linea",
+   "title_es": "Cargo de línea · Productos intermedios",
+   "title_en": "Line charge · Intermediate alcohol products",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-089",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C089.json",
+   "xcbl": "xcbl/C089.xcbl.xml"
+  },
+  {
+   "id": "C090",
+   "orig": "C090_c_l9_iepi_documento",
+   "title_es": "Cargo de factura · Productos intermedios",
+   "title_en": "Invoice charge · Intermediate alcohol products",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-090",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C090.json",
+   "xcbl": "xcbl/C090.xcbl.xml"
+  },
+  {
+   "id": "C091",
+   "orig": "C091_c_l9_iea_linea",
+   "title_es": "Cargo de línea · Alcohol y bebidas derivadas",
+   "title_en": "Line charge · Alcohol and spirits",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-091",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C091.json",
+   "xcbl": "xcbl/C091.xcbl.xml"
+  },
+  {
+   "id": "C092",
+   "orig": "C092_c_l9_iea_documento",
+   "title_es": "Cargo de factura · Alcohol y bebidas derivadas",
+   "title_en": "Invoice charge · Alcohol and spirits",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-092",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C092.json",
+   "xcbl": "xcbl/C092.xcbl.xml"
+  },
+  {
+   "id": "C093",
+   "orig": "C093_c_l9_iet_linea",
+   "title_es": "Cargo de línea · Labores del tabaco",
+   "title_en": "Line charge · Tobacco products",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-093",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C093.json",
+   "xcbl": "xcbl/C093.xcbl.xml"
+  },
+  {
+   "id": "C094",
+   "orig": "C094_c_l9_iet_documento",
+   "title_es": "Cargo de factura · Labores del tabaco",
+   "title_en": "Invoice charge · Tobacco products",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-094",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C094.json",
+   "xcbl": "xcbl/C094.xcbl.xml"
+  },
+  {
+   "id": "C095",
+   "orig": "C095_c_l9_ielc_linea",
+   "title_es": "Cargo de línea · Líquidos de cigarrillos electrónicos",
+   "title_en": "Line charge · E-cigarette liquids",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-095",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C095.json",
+   "xcbl": "xcbl/C095.xcbl.xml"
+  },
+  {
+   "id": "C096",
+   "orig": "C096_c_l9_ielc_documento",
+   "title_es": "Cargo de factura · Líquidos de cigarrillos electrónicos",
+   "title_en": "Invoice charge · E-cigarette liquids",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-096",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C096.json",
+   "xcbl": "xcbl/C096.xcbl.xml"
+  },
+  {
+   "id": "C097",
+   "orig": "C097_c_l9_iee_linea",
+   "title_es": "Cargo de línea · Electricidad",
+   "title_en": "Line charge · Electricity",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-097",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C097.json",
+   "xcbl": "xcbl/C097.xcbl.xml"
+  },
+  {
+   "id": "C098",
+   "orig": "C098_c_l9_iee_documento",
+   "title_es": "Cargo de factura · Electricidad",
+   "title_en": "Invoice charge · Electricity",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-098",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C098.json",
+   "xcbl": "xcbl/C098.xcbl.xml"
+  },
+  {
+   "id": "C099",
+   "orig": "C099_c_l9_iec_linea",
+   "title_es": "Cargo de línea · Carbón",
+   "title_en": "Line charge · Coal",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-099",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C099.json",
+   "xcbl": "xcbl/C099.xcbl.xml"
+  },
+  {
+   "id": "C100",
+   "orig": "C100_c_l9_iec_documento",
+   "title_es": "Cargo de factura · Carbón",
+   "title_en": "Invoice charge · Coal",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-100",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C100.json",
+   "xcbl": "xcbl/C100.xcbl.xml"
+  },
+  {
+   "id": "C101",
+   "orig": "C101_c_l9_iep_linea",
+   "title_es": "Cargo de línea · Envases de plástico no reutilizables",
+   "title_en": "Line charge · Non-reusable plastic packaging",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-101",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C101.json",
+   "xcbl": "xcbl/C101.xcbl.xml"
+  },
+  {
+   "id": "C102",
+   "orig": "C102_c_l9_iep_documento",
+   "title_es": "Cargo de factura · Envases de plástico no reutilizables",
+   "title_en": "Invoice charge · Non-reusable plastic packaging",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-102",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C102.json",
+   "xcbl": "xcbl/C102.xcbl.xml"
+  },
+  {
+   "id": "C103",
+   "orig": "C103_c_l9_iede_linea",
+   "title_es": "Cargo de línea · Depósito e incineración de residuos",
+   "title_en": "Line charge · Waste disposal and incineration",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-103",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C103.json",
+   "xcbl": "xcbl/C103.xcbl.xml"
+  },
+  {
+   "id": "C104",
+   "orig": "C104_c_l9_iede_documento",
+   "title_es": "Cargo de factura · Depósito e incineración de residuos",
+   "title_en": "Invoice charge · Waste disposal and incineration",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-104",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C104.json",
+   "xcbl": "xcbl/C104.xcbl.xml"
+  },
+  {
+   "id": "C105",
+   "orig": "C105_c_l9_imptas_linea",
+   "title_es": "Cargo de línea · Otros impuestos y tasas",
+   "title_en": "Line charge · Other taxes and levies",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-105",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C105.json",
+   "xcbl": "xcbl/C105.xcbl.xml"
+  },
+  {
+   "id": "C106",
+   "orig": "C106_c_l9_imptas_documento",
+   "title_es": "Cargo de factura · Otros impuestos y tasas",
+   "title_en": "Invoice charge · Other taxes and levies",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-106",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C106.json",
+   "xcbl": "xcbl/C106.xcbl.xml"
+  },
+  {
+   "id": "C107",
+   "orig": "C107_c_l9_resto_linea",
+   "title_es": "Cargo de línea · Otros cargos",
+   "title_en": "Line charge · Other charges",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-107",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C107.json",
+   "xcbl": "xcbl/C107.xcbl.xml"
+  },
+  {
+   "id": "C108",
+   "orig": "C108_c_l9_resto_documento",
+   "title_es": "Cargo de factura · Otros cargos",
+   "title_en": "Invoice charge · Other charges",
+   "g": 6,
+   "meta": [
+    "GNX-LAB-108",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C108.json",
+   "xcbl": "xcbl/C108.xcbl.xml"
+  },
+  {
+   "id": "C109",
+   "orig": "C109_c_l6_03_sin_referencia",
+   "title_es": "Inmueble sin referencia catastral informada (03)",
+   "title_en": "Property without a cadastral reference (03)",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-109",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C109.json",
+   "xcbl": "xcbl/C109.xcbl.xml"
+  },
+  {
+   "id": "C110",
+   "orig": "C110_c_l8_info",
+   "title_es": "Información normativa en una línea",
+   "title_en": "Regulatory information on a line",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-110",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C110.json",
+   "xcbl": "xcbl/C110.xcbl.xml"
+  },
+  {
+   "id": "C111",
+   "orig": "C111_c_l10_qr_verifactu",
+   "title_es": "Factura con referencia QR de VERI*FACTU",
+   "title_en": "Invoice with VERI*FACTU QR reference",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-111",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C111.json",
+   "xcbl": "xcbl/C111.xcbl.xml"
+  },
+  {
+   "id": "C112",
+   "orig": "C112_c_l10_qr_ticketbai",
+   "title_es": "Factura con referencia QR de TicketBAI",
+   "title_en": "Invoice with TicketBAI QR reference",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-112",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C112.json",
+   "xcbl": "xcbl/C112.xcbl.xml"
+  },
+  {
+   "id": "C113",
+   "orig": "C113_c_l10_aut",
+   "title_es": "Referencia a una autorización de facturación",
+   "title_en": "Billing authorisation reference",
+   "g": 7,
+   "meta": [
+    "GNX-LAB-113",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/C113.json",
+   "xcbl": "xcbl/C113.xcbl.xml"
+  },
+  {
+   "id": "CX01",
+   "orig": "CX01_MULTI_IVA",
+   "title_es": "Una factura con tres tipos de IVA",
+   "title_en": "Three VAT rates on one invoice",
+   "g": 3,
+   "meta": [
+    "CX-2026-001",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX01.json",
+   "xcbl": "xcbl/CX01.xcbl.xml"
+  },
+  {
+   "id": "CX02",
+   "orig": "CX02_DESCUENTOS_CARGOS",
+   "title_es": "Descuentos de línea y ajustes globales",
+   "title_en": "Line discounts and invoice adjustments",
+   "g": 6,
+   "meta": [
+    "CX-2026-002",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX02.json",
+   "xcbl": "xcbl/CX02.xcbl.xml"
+  },
+  {
+   "id": "CX03",
+   "orig": "CX03_RECARGO_EQUIVALENCIA",
+   "title_es": "Recargo de equivalencia con dos grupos fiscales",
+   "title_en": "Equivalence surcharge in two tax groups",
+   "g": 3,
+   "meta": [
+    "CX-2026-003",
+    "Proveedor Complejo Ejemplo SL",
+    "Ana López Ejemplo"
+   ],
+   "json": "Json/CX03.json",
+   "xcbl": "xcbl/CX03.xcbl.xml"
+  },
+  {
+   "id": "CX04",
+   "orig": "CX04_RETENCION_IRPF",
+   "title_es": "Servicios con IVA y retención del 15 %",
+   "title_en": "Services with VAT and 15% withholding",
+   "g": 5,
+   "meta": [
+    "CX-2026-004",
+    "Lucía Martín Ejemplo",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX04.json",
+   "xcbl": "xcbl/CX04.xcbl.xml"
+  },
+  {
+   "id": "CX05",
+   "orig": "CX05_ELECTRICIDAD",
+   "title_es": "Suministro eléctrico con impuesto especial e IVA",
+   "title_en": "Electricity supply with excise duty and VAT",
+   "g": 6,
+   "meta": [
+    "CX-2026-005",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX05.json",
+   "xcbl": "xcbl/CX05.xcbl.xml"
+  },
+  {
+   "id": "CX06",
+   "orig": "CX06_SUPLIDOS",
+   "title_es": "Suplidos en una factura de servicios",
+   "title_en": "Disbursements on a service invoice",
+   "g": 6,
+   "meta": [
+    "CX-2026-006",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX06.json",
+   "xcbl": "xcbl/CX06.xcbl.xml"
+  },
+  {
+   "id": "CX07",
+   "orig": "CX07_RECT_DIFERENCIAS",
+   "title_es": "Rectificación de dos facturas por diferencias",
+   "title_en": "Correction of two invoices for the difference",
+   "g": 1,
+   "meta": [
+    "CX-R-2026-007",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX07.json",
+   "xcbl": "xcbl/CX07.xcbl.xml"
+  },
+  {
+   "id": "CX08",
+   "orig": "CX08_RECT_SUSTITUCION",
+   "title_es": "Sustitución con importes de la factura anterior",
+   "title_en": "Replacement showing the original amounts",
+   "g": 1,
+   "meta": [
+    "CX-R-2026-008",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX08.json",
+   "xcbl": "xcbl/CX08.xcbl.xml"
+  },
+  {
+   "id": "CX09",
+   "orig": "CX09_SUJETA_EXENTA",
+   "title_es": "Servicios sujetos y exentos en una factura",
+   "title_en": "Taxable and exempt services on one invoice",
+   "g": 3,
+   "meta": [
+    "CX-2026-009",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX09.json",
+   "xcbl": "xcbl/CX09.xcbl.xml"
+  },
+  {
+   "id": "CX10",
+   "orig": "CX10_INVERSION_SUJETO_PASIVO",
+   "title_es": "Obra con inversión del sujeto pasivo",
+   "title_en": "Building work under reverse charge",
+   "g": 3,
+   "meta": [
+    "CX-2026-010",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX10.json",
+   "xcbl": "xcbl/CX10.xcbl.xml"
+  },
+  {
+   "id": "CX11",
+   "orig": "CX11_EXPORTACION",
+   "title_es": "Exportación de bienes con transporte",
+   "title_en": "Export of goods with transport",
+   "g": 3,
+   "meta": [
+    "CX-2026-011",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX11.json",
+   "xcbl": "xcbl/CX11.xcbl.xml"
+  },
+  {
+   "id": "CX12",
+   "orig": "CX12_TERCERO_SUST_SIMPLIFICADAS",
+   "title_es": "Canje de varias simplificadas por un tercero",
+   "title_en": "Third-party replacement of simplified invoices",
+   "g": 0,
+   "meta": [
+    "TE-CANJE-2026-012",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/CX12.json",
+   "xcbl": "xcbl/CX12.xcbl.xml"
+  },
+  {
+   "id": "A001",
+   "orig": "A001_copia_c002",
+   "title_es": "Copia · Factura expedida por un tercero",
+   "title_en": "Copy · Invoice issued by a third party",
+   "g": 0,
+   "meta": [
+    "TE-2026-002",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A001.json",
+   "xcbl": "xcbl/A001.xcbl.xml"
+  },
+  {
+   "id": "A002",
+   "orig": "A002_copia_c006",
+   "title_es": "Copia · Canje de factura simplificada",
+   "title_en": "Copy · Replacement of a simplified invoice",
+   "g": 0,
+   "meta": [
+    "C-LAB-006",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A002.json",
+   "xcbl": "xcbl/A002.xcbl.xml"
+  },
+  {
+   "id": "A003",
+   "orig": "A003_copia_cx12",
+   "title_es": "Copia · Canje de varias simplificadas por un tercero",
+   "title_en": "Copy · Third-party replacement of simplified invoices",
+   "g": 0,
+   "meta": [
+    "TE-CANJE-2026-012",
+    "Proveedor Complejo Ejemplo SL",
+    "Cliente Complejo Ejemplo SL"
+   ],
+   "json": "Json/A003.json",
+   "xcbl": "xcbl/A003.xcbl.xml"
+  },
+  {
+   "id": "A004",
+   "orig": "A004_copia_c007",
+   "title_es": "Copia · Autofactura emitida por el cliente",
+   "title_en": "Copy · Self-billing by the customer",
+   "g": 0,
+   "meta": [
+    "AF-2026-009",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A004.json",
+   "xcbl": "xcbl/A004.xcbl.xml"
+  },
+  {
+   "id": "A005",
+   "orig": "A005_copia_c035",
+   "title_es": "Copia · Rectificación por diferencias (R1)",
+   "title_en": "Copy · Correction for the difference (R1)",
+   "g": 0,
+   "meta": [
+    "R-LAB-035",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A005.json",
+   "xcbl": "xcbl/A005.xcbl.xml"
+  },
+  {
+   "id": "A006",
+   "orig": "A006_rectificativa_384_EM_R1_S",
+   "title_es": "Proveedor · Descuento posterior R1 (por sustitución)",
+   "title_en": "Supplier · Subsequent discount R1 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-EM-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A006.json",
+   "xcbl": "xcbl/A006.xcbl.xml"
+  },
+  {
+   "id": "A007",
+   "orig": "A007_copia_a006",
+   "title_es": "Copia · Proveedor · Descuento posterior R1 (por sustitución)",
+   "title_en": "Copy · Supplier · Subsequent discount R1 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-EM-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A007.json",
+   "xcbl": "xcbl/A007.xcbl.xml"
+  },
+  {
+   "id": "A008",
+   "orig": "A008_copia_c036",
+   "title_es": "Copia · Concurso del cliente por diferencias (R2)",
+   "title_en": "Copy · Customer insolvency correction (R2, difference)",
+   "g": 0,
+   "meta": [
+    "R-LAB-036",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A008.json",
+   "xcbl": "xcbl/A008.xcbl.xml"
+  },
+  {
+   "id": "A009",
+   "orig": "A009_rectificativa_384_EM_R2_S",
+   "title_es": "Proveedor · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Supplier · Customer insolvency R2 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-EM-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A009.json",
+   "xcbl": "xcbl/A009.xcbl.xml"
+  },
+  {
+   "id": "A010",
+   "orig": "A010_copia_a009",
+   "title_es": "Copia · Proveedor · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Copy · Supplier · Customer insolvency R2 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-EM-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A010.json",
+   "xcbl": "xcbl/A010.xcbl.xml"
+  },
+  {
+   "id": "A011",
+   "orig": "A011_copia_c037",
+   "title_es": "Copia · Crédito incobrable por diferencias (R3)",
+   "title_en": "Copy · Bad debt correction (R3, difference)",
+   "g": 0,
+   "meta": [
+    "R-LAB-037",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A011.json",
+   "xcbl": "xcbl/A011.xcbl.xml"
+  },
+  {
+   "id": "A012",
+   "orig": "A012_rectificativa_384_EM_R3_S",
+   "title_es": "Proveedor · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Supplier · Bad debt R3 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-EM-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A012.json",
+   "xcbl": "xcbl/A012.xcbl.xml"
+  },
+  {
+   "id": "A013",
+   "orig": "A013_copia_a012",
+   "title_es": "Copia · Proveedor · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Copy · Supplier · Bad debt R3 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-EM-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A013.json",
+   "xcbl": "xcbl/A013.xcbl.xml"
+  },
+  {
+   "id": "A014",
+   "orig": "A014_copia_c004",
+   "title_es": "Copia · Rectificación por diferencias",
+   "title_en": "Copy · Correction for the difference",
+   "g": 0,
+   "meta": [
+    "R-2026-004",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A014.json",
+   "xcbl": "xcbl/A014.xcbl.xml"
+  },
+  {
+   "id": "A015",
+   "orig": "A015_copia_c005",
+   "title_es": "Copia · Rectificación por sustitución",
+   "title_en": "Copy · Correction by replacement",
+   "g": 0,
+   "meta": [
+    "R-LAB-005",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A015.json",
+   "xcbl": "xcbl/A015.xcbl.xml"
+  },
+  {
+   "id": "A016",
+   "orig": "A016_rectificativa_384_TE_R1_I",
+   "title_es": "Tercero · Descuento posterior R1 (por diferencias)",
+   "title_en": "Third party · Subsequent discount R1 (difference)",
+   "g": 1,
+   "meta": [
+    "R-TE-R1-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A016.json",
+   "xcbl": "xcbl/A016.xcbl.xml"
+  },
+  {
+   "id": "A017",
+   "orig": "A017_copia_a016",
+   "title_es": "Copia · Tercero · Descuento posterior R1 (por diferencias)",
+   "title_en": "Copy · Third party · Subsequent discount R1 (difference)",
+   "g": 0,
+   "meta": [
+    "R-TE-R1-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A017.json",
+   "xcbl": "xcbl/A017.xcbl.xml"
+  },
+  {
+   "id": "A018",
+   "orig": "A018_rectificativa_384_TE_R1_S",
+   "title_es": "Tercero · Descuento posterior R1 (por sustitución)",
+   "title_en": "Third party · Subsequent discount R1 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-TE-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A018.json",
+   "xcbl": "xcbl/A018.xcbl.xml"
+  },
+  {
+   "id": "A019",
+   "orig": "A019_copia_a018",
+   "title_es": "Copia · Tercero · Descuento posterior R1 (por sustitución)",
+   "title_en": "Copy · Third party · Subsequent discount R1 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-TE-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A019.json",
+   "xcbl": "xcbl/A019.xcbl.xml"
+  },
+  {
+   "id": "A020",
+   "orig": "A020_rectificativa_384_TE_R2_I",
+   "title_es": "Tercero · Concurso del cliente R2 (por diferencias)",
+   "title_en": "Third party · Customer insolvency R2 (difference)",
+   "g": 1,
+   "meta": [
+    "R-TE-R2-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A020.json",
+   "xcbl": "xcbl/A020.xcbl.xml"
+  },
+  {
+   "id": "A021",
+   "orig": "A021_copia_a020",
+   "title_es": "Copia · Tercero · Concurso del cliente R2 (por diferencias)",
+   "title_en": "Copy · Third party · Customer insolvency R2 (difference)",
+   "g": 0,
+   "meta": [
+    "R-TE-R2-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A021.json",
+   "xcbl": "xcbl/A021.xcbl.xml"
+  },
+  {
+   "id": "A022",
+   "orig": "A022_rectificativa_384_TE_R2_S",
+   "title_es": "Tercero · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Third party · Customer insolvency R2 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-TE-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A022.json",
+   "xcbl": "xcbl/A022.xcbl.xml"
+  },
+  {
+   "id": "A023",
+   "orig": "A023_copia_a022",
+   "title_es": "Copia · Tercero · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Copy · Third party · Customer insolvency R2 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-TE-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A023.json",
+   "xcbl": "xcbl/A023.xcbl.xml"
+  },
+  {
+   "id": "A024",
+   "orig": "A024_rectificativa_384_TE_R3_I",
+   "title_es": "Tercero · Crédito incobrable R3 (por diferencias)",
+   "title_en": "Third party · Bad debt R3 (difference)",
+   "g": 1,
+   "meta": [
+    "R-TE-R3-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A024.json",
+   "xcbl": "xcbl/A024.xcbl.xml"
+  },
+  {
+   "id": "A025",
+   "orig": "A025_copia_a024",
+   "title_es": "Copia · Tercero · Crédito incobrable R3 (por diferencias)",
+   "title_en": "Copy · Third party · Bad debt R3 (difference)",
+   "g": 0,
+   "meta": [
+    "R-TE-R3-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A025.json",
+   "xcbl": "xcbl/A025.xcbl.xml"
+  },
+  {
+   "id": "A026",
+   "orig": "A026_rectificativa_384_TE_R3_S",
+   "title_es": "Tercero · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Third party · Bad debt R3 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-TE-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A026.json",
+   "xcbl": "xcbl/A026.xcbl.xml"
+  },
+  {
+   "id": "A027",
+   "orig": "A027_copia_a026",
+   "title_es": "Copia · Tercero · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Copy · Third party · Bad debt R3 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-TE-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A027.json",
+   "xcbl": "xcbl/A027.xcbl.xml"
+  },
+  {
+   "id": "A028",
+   "orig": "A028_rectificativa_384_TE_R4_I",
+   "title_es": "Tercero · Error de precio R4 (por diferencias)",
+   "title_en": "Third party · Pricing error R4 (difference)",
+   "g": 1,
+   "meta": [
+    "R-TE-R4-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A028.json",
+   "xcbl": "xcbl/A028.xcbl.xml"
+  },
+  {
+   "id": "A029",
+   "orig": "A029_copia_a028",
+   "title_es": "Copia · Tercero · Error de precio R4 (por diferencias)",
+   "title_en": "Copy · Third party · Pricing error R4 (difference)",
+   "g": 0,
+   "meta": [
+    "R-TE-R4-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A029.json",
+   "xcbl": "xcbl/A029.xcbl.xml"
+  },
+  {
+   "id": "A030",
+   "orig": "A030_rectificativa_384_TE_R4_S",
+   "title_es": "Tercero · Error de precio R4 (por sustitución)",
+   "title_en": "Third party · Pricing error R4 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-TE-R4-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A030.json",
+   "xcbl": "xcbl/A030.xcbl.xml"
+  },
+  {
+   "id": "A031",
+   "orig": "A031_copia_a030",
+   "title_es": "Copia · Tercero · Error de precio R4 (por sustitución)",
+   "title_en": "Copy · Third party · Pricing error R4 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-TE-R4-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A031.json",
+   "xcbl": "xcbl/A031.xcbl.xml"
+  },
+  {
+   "id": "A032",
+   "orig": "A032_rectificativa_471_RE_R1_I",
+   "title_es": "Destinatario · Descuento posterior R1 (por diferencias)",
+   "title_en": "Customer · Subsequent discount R1 (difference)",
+   "g": 1,
+   "meta": [
+    "R-RE-R1-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A032.json",
+   "xcbl": "xcbl/A032.xcbl.xml"
+  },
+  {
+   "id": "A033",
+   "orig": "A033_copia_a032",
+   "title_es": "Copia · Destinatario · Descuento posterior R1 (por diferencias)",
+   "title_en": "Copy · Customer · Subsequent discount R1 (difference)",
+   "g": 0,
+   "meta": [
+    "R-RE-R1-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A033.json",
+   "xcbl": "xcbl/A033.xcbl.xml"
+  },
+  {
+   "id": "A034",
+   "orig": "A034_rectificativa_471_RE_R1_S",
+   "title_es": "Destinatario · Descuento posterior R1 (por sustitución)",
+   "title_en": "Customer · Subsequent discount R1 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-RE-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A034.json",
+   "xcbl": "xcbl/A034.xcbl.xml"
+  },
+  {
+   "id": "A035",
+   "orig": "A035_copia_a034",
+   "title_es": "Copia · Destinatario · Descuento posterior R1 (por sustitución)",
+   "title_en": "Copy · Customer · Subsequent discount R1 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-RE-R1-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A035.json",
+   "xcbl": "xcbl/A035.xcbl.xml"
+  },
+  {
+   "id": "A036",
+   "orig": "A036_rectificativa_471_RE_R2_I",
+   "title_es": "Destinatario · Concurso del cliente R2 (por diferencias)",
+   "title_en": "Customer · Customer insolvency R2 (difference)",
+   "g": 1,
+   "meta": [
+    "R-RE-R2-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A036.json",
+   "xcbl": "xcbl/A036.xcbl.xml"
+  },
+  {
+   "id": "A037",
+   "orig": "A037_copia_a036",
+   "title_es": "Copia · Destinatario · Concurso del cliente R2 (por diferencias)",
+   "title_en": "Copy · Customer · Customer insolvency R2 (difference)",
+   "g": 0,
+   "meta": [
+    "R-RE-R2-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A037.json",
+   "xcbl": "xcbl/A037.xcbl.xml"
+  },
+  {
+   "id": "A038",
+   "orig": "A038_rectificativa_471_RE_R2_S",
+   "title_es": "Destinatario · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Customer · Customer insolvency R2 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-RE-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A038.json",
+   "xcbl": "xcbl/A038.xcbl.xml"
+  },
+  {
+   "id": "A039",
+   "orig": "A039_copia_a038",
+   "title_es": "Copia · Destinatario · Concurso del cliente R2 (por sustitución)",
+   "title_en": "Copy · Customer · Customer insolvency R2 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-RE-R2-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A039.json",
+   "xcbl": "xcbl/A039.xcbl.xml"
+  },
+  {
+   "id": "A040",
+   "orig": "A040_rectificativa_471_RE_R3_I",
+   "title_es": "Destinatario · Crédito incobrable R3 (por diferencias)",
+   "title_en": "Customer · Bad debt R3 (difference)",
+   "g": 1,
+   "meta": [
+    "R-RE-R3-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A040.json",
+   "xcbl": "xcbl/A040.xcbl.xml"
+  },
+  {
+   "id": "A041",
+   "orig": "A041_copia_a040",
+   "title_es": "Copia · Destinatario · Crédito incobrable R3 (por diferencias)",
+   "title_en": "Copy · Customer · Bad debt R3 (difference)",
+   "g": 0,
+   "meta": [
+    "R-RE-R3-I-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A041.json",
+   "xcbl": "xcbl/A041.xcbl.xml"
+  },
+  {
+   "id": "A042",
+   "orig": "A042_rectificativa_471_RE_R3_S",
+   "title_es": "Destinatario · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Customer · Bad debt R3 (replacement)",
+   "g": 1,
+   "meta": [
+    "R-RE-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A042.json",
+   "xcbl": "xcbl/A042.xcbl.xml"
+  },
+  {
+   "id": "A043",
+   "orig": "A043_copia_a042",
+   "title_es": "Copia · Destinatario · Crédito incobrable R3 (por sustitución)",
+   "title_en": "Copy · Customer · Bad debt R3 (replacement)",
+   "g": 0,
+   "meta": [
+    "R-RE-R3-S-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A043.json",
+   "xcbl": "xcbl/A043.xcbl.xml"
+  },
+  {
+   "id": "A044",
+   "orig": "A044_copia_c008",
+   "title_es": "Copia · Autofactura rectificativa por diferencias",
+   "title_en": "Copy · Self-billed correction for the difference",
+   "g": 0,
+   "meta": [
+    "RAF-LAB-008",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A044.json",
+   "xcbl": "xcbl/A044.xcbl.xml"
+  },
+  {
+   "id": "A045",
+   "orig": "A045_copia_c009",
+   "title_es": "Copia · Autofactura rectificativa por sustitución",
+   "title_en": "Copy · Replacement self-billed invoice",
+   "g": 0,
+   "meta": [
+    "RAF-LAB-009",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A045.json",
+   "xcbl": "xcbl/A045.xcbl.xml"
+  },
+  {
+   "id": "A046",
+   "orig": "A046_simplificada_cualificada",
+   "title_es": "Factura simplificada con identificación del cliente",
+   "title_en": "Simplified invoice identifying the customer",
+   "g": 0,
+   "meta": [
+    "SC-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A046.json",
+   "xcbl": "xcbl/A046.xcbl.xml"
+  },
+  {
+   "id": "A047",
+   "orig": "A047_recapitulativa",
+   "title_es": "Factura recapitulativa de varios servicios",
+   "title_en": "Summary invoice covering several services",
+   "g": 0,
+   "meta": [
+    "REC-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A047.json",
+   "xcbl": "xcbl/A047.xcbl.xml"
+  },
+  {
+   "id": "A048",
+   "orig": "A048_anticipo_cobrado",
+   "title_es": "Anticipo cobrado a cuenta de una instalación",
+   "title_en": "Advance received for an installation",
+   "g": 2,
+   "meta": [
+    "ANT-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A048.json",
+   "xcbl": "xcbl/A048.xcbl.xml"
+  },
+  {
+   "id": "A049",
+   "orig": "A049_final_con_anticipo",
+   "title_es": "Factura final con deducción del anticipo",
+   "title_en": "Final invoice deducting the advance",
+   "g": 2,
+   "meta": [
+    "FIN-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A049.json",
+   "xcbl": "xcbl/A049.xcbl.xml"
+  },
+  {
+   "id": "A050",
+   "orig": "A050_rectificacion_volumen",
+   "title_es": "Abono por descuento sobre el volumen de compras",
+   "title_en": "Credit for a purchase volume discount",
+   "g": 1,
+   "meta": [
+    "RV-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A050.json",
+   "xcbl": "xcbl/A050.xcbl.xml"
+  },
+  {
+   "id": "A051",
+   "orig": "A051_duplicado_extravio",
+   "title_es": "Duplicado por extravío del original",
+   "title_en": "Duplicate for a lost original",
+   "g": 0,
+   "meta": [
+    "F-2026-014",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A051.json",
+   "xcbl": "xcbl/A051.xcbl.xml"
+  },
+  {
+   "id": "A052",
+   "orig": "A052_pago_parcial",
+   "title_es": "Cobro parcial con saldo pendiente",
+   "title_en": "Partial payment with outstanding balance",
+   "g": 2,
+   "meta": [
+    "PF-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A052.json",
+   "xcbl": "xcbl/A052.xcbl.xml"
+  },
+  {
+   "id": "A053",
+   "orig": "A053_vendedor_solo_nif_iva",
+   "title_es": "Vendedor identificado solo por NIF-IVA",
+   "title_en": "Seller identified by VAT number only",
+   "g": 0,
+   "meta": [
+    "VAT-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A053.json",
+   "xcbl": "xcbl/A053.xcbl.xml"
+  },
+  {
+   "id": "A054",
+   "orig": "A054_vendedor_solo_nif_nacional",
+   "title_es": "Vendedor identificado solo por NIF nacional",
+   "title_en": "Seller identified by national tax ID only",
+   "g": 0,
+   "meta": [
+    "LOC-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A054.json",
+   "xcbl": "xcbl/A054.xcbl.xml"
+  },
+  {
+   "id": "A055",
+   "orig": "A055_domicilio_postal_extranjero",
+   "title_es": "Factura con domicilio postal extranjero",
+   "title_en": "Invoice with a foreign postal address",
+   "g": 0,
+   "meta": [
+    "DIR-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A055.json",
+   "xcbl": "xcbl/A055.xcbl.xml"
+  },
+  {
+   "id": "A056",
+   "orig": "A056_rectificacion_total",
+   "title_es": "Abono por devolución íntegra de la operación",
+   "title_en": "Credit for a full reversal",
+   "g": 1,
+   "meta": [
+    "RTOT-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A056.json",
+   "xcbl": "xcbl/A056.xcbl.xml"
+  },
+  {
+   "id": "A057",
+   "orig": "A057_dos_claves_regimen",
+   "title_es": "Alquiler con dos claves de régimen fiscal",
+   "title_en": "Rental with two tax regime codes",
+   "g": 4,
+   "meta": [
+    "REG-CAJA-LOCAL-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/A057.json",
+   "xcbl": "xcbl/A057.xcbl.xml"
+  },
+  {
+   "id": "ANT",
+   "orig": "__ANT-2026-001.json__",
+   "title_es": "Anticipo cobrado a cuenta de una instalación · ANT-2026-001",
+   "title_en": "Advance received for an installation · ANT-2026-001",
+   "g": 2,
+   "meta": [
+    "ANT-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/ANT.json",
+   "xcbl": "xcbl/ANT.xcbl.xml"
+  },
+  {
+   "id": "FIN",
+   "orig": "__FIN-2026-001.json__",
+   "title_es": "Factura final con deducción del anticipo · FIN-2026-001",
+   "title_en": "Final invoice deducting the advance · FIN-2026-001",
+   "g": 2,
+   "meta": [
+    "FIN-2026-001",
+    "Proveedor Ejemplo SL",
+    "Cliente Ejemplo SL"
+   ],
+   "json": "Json/FIN.json",
+   "xcbl": "xcbl/FIN.xcbl.xml"
+  }
+ ]
+}

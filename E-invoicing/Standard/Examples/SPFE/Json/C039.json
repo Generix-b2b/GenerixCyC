@@ -1,0 +1,164 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-20"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "RegistrationData": {
+                "AdditionalRegistrationData": "Sociedad de ejemplo inscrita en el registro mercantil de prueba."
+              },
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "ContactDetails": {
+                "Telephone": "+34 910 000 001",
+                "ElectronicMail": "ventas@example.invalid"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "ContactDetails": {
+                "Telephone": "+34 910 000 002",
+                "ElectronicMail": "compras@example.invalid"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "GNX-LAB-039",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "BuyerReferences": [
+                "COMPRAS-039"
+              ]
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-14T10:15:00+01:00",
+              "InvoicingPeriod": {
+                "StartDate": "2026-11-01",
+                "EndDate": "2026-11-12"
+              },
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 99
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 20.79
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "GeneralDiscounts": [
+                {
+                  "Discount": {
+                    "DiscountReason": "Descuento comercial de factura",
+                    "DiscountAmount": 1,
+                    "DiscountTax": {
+                      "TaxTypeCode": "S",
+                      "TaxRate": 21
+                    }
+                  }
+                }
+              ],
+              "TotalGeneralDiscounts": 1,
+              "TotalNetAmount": 100,
+              "TotalGrossAmount": 99,
+              "TotalTaxOutputs": 20.79,
+              "InvoiceTotal": 119.79,
+              "TotalPayableAmount": 119.79
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Operación de ensayo de mapeo IVA / 01",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "Discounts": [
+                    {
+                      "Discount": {
+                        "DiscountReason": "Descuento de línea",
+                        "DiscountAmount": 1
+                      }
+                    }
+                  ],
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 100.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 21.0
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 202,
+                  "TotalCost": 100,
+                  "ItemLongDescription": "Servicio mensual de mantenimiento preventivo.",
+                  "PriceBaseQuantity": 2
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-14",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento.",
+                  "Account": {
+                    "AccountNumber": "CUENTA-DE-PRUEBA-039"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

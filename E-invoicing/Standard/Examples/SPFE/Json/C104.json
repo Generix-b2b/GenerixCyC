@@ -1,0 +1,136 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-20"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "GNX-LAB-104",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL"
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-14",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 105
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 22.05
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "GeneralCharges": [
+                {
+                  "Charge": {
+                    "ChargeReason": "Impuesto sobre el depósito de residuos en vertederos, la incineración y la coincineración de residuos.",
+                    "ChargeAmount": 5,
+                    "ChargeTax": {
+                      "TaxTypeCode": "S",
+                      "TaxRate": 21
+                    },
+                    "SpecificTax": {
+                      "TaxTypeCode": "IEDE",
+                      "TaxAmount": 5
+                    }
+                  }
+                }
+              ],
+              "TotalGeneralCharges": 5,
+              "TotalNetAmount": 100,
+              "TotalGrossAmount": 105,
+              "TotalTaxOutputs": 22.05,
+              "InvoiceTotal": 127.05,
+              "TotalPayableAmount": 127.05
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Servicio de mantenimiento",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 100.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 21.0
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 100
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-14",
+                  "PaymentTermsNote": "Pago al vencimiento."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

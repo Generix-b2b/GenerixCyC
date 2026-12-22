@@ -1,0 +1,127 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-20"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "GNX-LAB-041",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "Notes": [
+                {
+                  "Note": {
+                    "SubjectCode": "REG",
+                    "Text": "régimen especial de los bienes usados"
+                  }
+                }
+              ]
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-14",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "F",
+                  "TaxRate": 0,
+                  "TaxableBase": {
+                    "TotalAmount": 100
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 0
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 100,
+              "TotalGrossAmount": 100,
+              "TotalTaxOutputs": 0,
+              "InvoiceTotal": 100,
+              "TotalPayableAmount": 100
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Operación de ensayo de mapeo IVA / 03",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "03",
+                        "TaxOperationType": "F",
+                        "TaxRate": 0,
+                        "TaxableBase": {
+                          "TotalAmount": 100.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 0.0
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 100
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-14",
+                  "PaymentTermsNote": "Pago al vencimiento."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "TE",
+      "SubmissionDate": "2026-11-24"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "ThirdParty": [
+            {
+              "TaxIdentification": {
+                "TaxIdentificationNumber": "B00000034"
+              },
+              "LegalEntity": {
+                "CorporateName": "Tercero Expedidor Ejemplo SL",
+                "Address": {
+                  "Address": "Calle de la Muestra 3",
+                  "PostCode": "28003",
+                  "Town": "Madrid",
+                  "Province": "Madrid",
+                  "CountryCode": "ES"
+                }
+              }
+            }
+          ]
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "R-TE-R1-S-2026-001",
+              "InvoiceDocumentType": "384",
+              "InvoiceClass": "COPIA",
+              "Corrective": {
+                "InvoiceNumber": "F-TE-R1-2025-001",
+                "InvoiceIssueDate": "2025-10-20",
+                "ReasonCode": "R1",
+                "ReasonDescription": "Descuento posterior pactado sobre la operación original (art. 80.Uno LIVA).",
+                "CorrectionMethod": "S",
+                "CorrectiveAmounts": {
+                  "GrossAmount": 100,
+                  "TaxAmount": 21
+                }
+              }
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-24",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 80.0
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 16.8
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 80.0,
+              "TotalGrossAmount": 80.0,
+              "TotalTaxOutputs": 16.8,
+              "InvoiceTotal": 96.8,
+              "TotalPayableAmount": 96.8
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Descuento posterior pactado sobre la operación original (art. 80.Uno LIVA).",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 80.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 16.8
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 80.0,
+                  "TotalCost": 80.0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

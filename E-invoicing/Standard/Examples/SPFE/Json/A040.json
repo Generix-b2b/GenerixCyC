@@ -1,0 +1,126 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "RE",
+      "SubmissionDate": "2026-11-24"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "R-RE-R3-I-2026-001",
+              "InvoiceDocumentType": "471",
+              "InvoiceClass": "ORIGINAL",
+              "Corrective": {
+                "InvoiceNumber": "F-RE-R3-2025-001",
+                "InvoiceIssueDate": "2025-10-20",
+                "ReasonCode": "R3",
+                "ReasonDescription": "Reducción por crédito parcialmente incobrable tras el plazo aplicable y reclamación acreditada (art. 80.Cuatro LIVA).",
+                "CorrectionMethod": "I"
+              },
+              "Notes": [
+                {
+                  "Note": {
+                    "SubjectCode": "REG",
+                    "Text": "facturación por el destinatario"
+                  }
+                }
+              ]
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-24",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": -20.0
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": -4.2
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": -20.0,
+              "TotalGrossAmount": -20.0,
+              "TotalTaxOutputs": -4.2,
+              "InvoiceTotal": -24.2,
+              "TotalPayableAmount": -24.2
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Reducción por crédito parcialmente incobrable tras el plazo aplicable y reclamación acreditada (art. 80.Cuatro LIVA).",
+                  "Quantity": -1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": -20.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": -4.2
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 20.0,
+                  "TotalCost": -20.0
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

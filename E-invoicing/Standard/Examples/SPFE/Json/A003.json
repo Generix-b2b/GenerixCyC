@@ -1,0 +1,222 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "TE",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Complejo Ejemplo SL",
+              "Address": {
+                "Address": "Avenida de Prueba 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000026"
+            }
+          },
+          "ThirdParty": [
+            {
+              "TaxIdentification": {
+                "TaxIdentificationNumber": "ESB00000034"
+              },
+              "PartyIdentification": "B00000034",
+              "LegalEntity": {
+                "CorporateName": "Tercero Emisor Ejemplo SL",
+                "Address": {
+                  "Address": "Calle del Tercero 3",
+                  "PostCode": "28003",
+                  "Town": "Madrid",
+                  "Province": "Madrid",
+                  "CountryCode": "ES"
+                },
+                "LegalRegistrationIdentifier": "B00000034"
+              }
+            }
+          ]
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "TE-CANJE-2026-012",
+              "InvoiceDocumentType": "388",
+              "InvoiceClass": "COPIA",
+              "AdditionalPrecedingInvoices": [
+                {
+                  "InvoiceNumber": "FS-2026-001",
+                  "InvoiceIssueDate": "2026-11-01"
+                },
+                {
+                  "InvoiceNumber": "FS-2026-002",
+                  "InvoiceIssueDate": "2026-11-01"
+                },
+                {
+                  "InvoiceNumber": "FS-2026-003",
+                  "InvoiceIssueDate": "2026-11-01"
+                }
+              ],
+              "InvoiceDescription": "Factura expedida por un tercero que sustituye varias facturas simplificadas."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 500
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 105
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxOperationType": "S",
+                  "TaxRate": 10,
+                  "TaxableBase": {
+                    "TotalAmount": 100
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 10
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 600,
+              "TotalGrossAmount": 600,
+              "TotalTaxOutputs": 115,
+              "InvoiceTotal": 715,
+              "TotalPayableAmount": 715
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Suministros acumulados",
+                  "Quantity": 6,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 300
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 63
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 50,
+                  "TotalCost": 300
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "2",
+                  "ItemDescription": "Servicios acumulados",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 200
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 42
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 200
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "3",
+                  "ItemDescription": "Transporte de viajeros y sus equipajes",
+                  "Quantity": 5,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 10,
+                        "TaxableBase": {
+                          "TotalAmount": 100
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 10
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 20,
+                  "TotalCost": 100
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento.",
+                  "Account": {
+                    "AccountNumber": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

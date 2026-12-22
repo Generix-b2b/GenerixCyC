@@ -1,0 +1,212 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-25",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-22"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000018"
+            },
+            "PartyIdentification": "B00000018",
+            "LegalEntity": {
+              "CorporateName": "Proveedor Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000018",
+              "Address": {
+                "Address": "Calle de Ejemplo 1",
+                "PostCode": "28001",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "PersonTypeCode": "J",
+              "ResidenceTypeCode": "R",
+              "TaxIdentificationNumber": "ESB00000026"
+            },
+            "PartyIdentification": "B00000026",
+            "LegalEntity": {
+              "CorporateName": "Cliente Complejo Ejemplo SL",
+              "LegalRegistrationIdentifier": "B00000026",
+              "Address": {
+                "Address": "Avenida de Prueba 2",
+                "PostCode": "28002",
+                "Town": "Madrid",
+                "Province": "Madrid",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "CX-2026-001",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "InvoiceDescription": "Caso complejo con tres líneas y tres tipos de IVA."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-22",
+              "InvoiceCurrencyCode": "EUR",
+              "LanguageName": "es"
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 1,
+                  "ItemDescription": "Servicios de consultoría",
+                  "Quantity": 2,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 21,
+                        "TaxableBase": {
+                          "TotalAmount": 200
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 42
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 200
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 2,
+                  "ItemDescription": "Transporte de viajeros y sus equipajes",
+                  "Quantity": 3,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 10,
+                        "TaxableBase": {
+                          "TotalAmount": 150
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 15
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 50,
+                  "TotalCost": 150
+                }
+              },
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": 3,
+                  "ItemDescription": "Publicaciones técnicas",
+                  "Quantity": 4,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IVA",
+                        "TaxRegimeCode": "01",
+                        "TaxOperationType": "S",
+                        "TaxRate": 4,
+                        "TaxableBase": {
+                          "TotalAmount": 80
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 3.2
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 20,
+                  "TotalCost": 80
+                }
+              }
+            ],
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "S",
+                  "TaxRate": 21,
+                  "TaxableBase": {
+                    "TotalAmount": 200
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 42
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "S",
+                  "TaxRate": 10,
+                  "TaxableBase": {
+                    "TotalAmount": 150
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 15
+                  }
+                }
+              },
+              {
+                "Tax": {
+                  "TaxTypeCode": "IVA",
+                  "TaxRegimeCode": "01",
+                  "TaxOperationType": "S",
+                  "TaxRate": 4,
+                  "TaxableBase": {
+                    "TotalAmount": 80
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 3.2
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 430,
+              "TotalGrossAmount": 430,
+              "TotalTaxOutputs": 60.2,
+              "InvoiceTotal": 490.2,
+              "TotalPayableAmount": 490.2
+            },
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-22",
+                  "PaymentMeans": "30",
+                  "PaymentTermsNote": "Pago al vencimiento. Vencimiento: 2026-12-22",
+                  "Account": {
+                    "IBAN": "ES9121000418450200051332"
+                  }
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}

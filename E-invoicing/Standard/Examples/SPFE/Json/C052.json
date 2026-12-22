@@ -1,0 +1,121 @@
+{
+  "InvoiceGNX": {
+    "FileHeader": {
+      "SchemaVersion": "GNX-SPFE-2026-11-14",
+      "Modality": "I",
+      "InvoiceIssuerType": "EM",
+      "SubmissionDate": "2026-11-20"
+    },
+    "Invoices": [
+      {
+        "Parties": {
+          "SellerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "B00000018"
+            },
+            "LegalEntity": {
+              "CorporateName": "Proveedor Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 1",
+                "PostCode": "35001",
+                "Town": "Las Palmas de Gran Canaria",
+                "Province": "Las Palmas",
+                "CountryCode": "ES"
+              },
+              "LegalRegistrationIdentifier": "B00000018"
+            }
+          },
+          "BuyerParty": {
+            "TaxIdentification": {
+              "TaxIdentificationNumber": "B00000026"
+            },
+            "LegalEntity": {
+              "CorporateName": "Cliente Ejemplo SL",
+              "Address": {
+                "Address": "Calle de la Muestra 2",
+                "PostCode": "35001",
+                "Town": "Las Palmas de Gran Canaria",
+                "Province": "Las Palmas",
+                "CountryCode": "ES"
+              }
+            }
+          }
+        },
+        "Invoice": [
+          {
+            "InvoiceHeader": {
+              "InvoiceNumber": "GNX-LAB-052",
+              "InvoiceDocumentType": "380",
+              "InvoiceClass": "ORIGINAL",
+              "InvoiceDescription": "Entrega de bienes expedidos fuera del territorio de aplicación del impuesto por el vendedor. Se presupone acreditación aduanera de la salida."
+            },
+            "InvoiceIssueData": {
+              "IssueDate": "2026-11-14",
+              "InvoiceCurrencyCode": "EUR"
+            },
+            "TaxesOutputs": [
+              {
+                "Tax": {
+                  "TaxOperationType": "G",
+                  "TaxExemptionReason": "Exportación de bienes fuera de la Unión.",
+                  "TaxExemptionReasonCode": "VATEX-EU-G",
+                  "TaxRate": 0,
+                  "TaxableBase": {
+                    "TotalAmount": 100
+                  },
+                  "TaxAmount": {
+                    "TotalAmount": 0
+                  }
+                }
+              }
+            ],
+            "InvoiceTotals": {
+              "TotalNetAmount": 100,
+              "TotalGrossAmount": 100,
+              "TotalTaxOutputs": 0,
+              "InvoiceTotal": 100,
+              "TotalPayableAmount": 100
+            },
+            "Items": [
+              {
+                "InvoiceLine": {
+                  "SequenceNumber": "1",
+                  "ItemDescription": "Bien de prueba destinado a exportación",
+                  "Quantity": 1,
+                  "UnitOfMeasure": "C62",
+                  "TaxesOutputs": [
+                    {
+                      "Tax": {
+                        "TaxTypeCode": "IGIC",
+                        "TaxRegimeCode": "02",
+                        "TaxOperationType": "G",
+                        "TaxExemptionReasonCode": "VATEX-EU-G",
+                        "TaxRate": 0,
+                        "TaxableBase": {
+                          "TotalAmount": 100.0
+                        },
+                        "TaxAmount": {
+                          "TotalAmount": 0.0
+                        }
+                      }
+                    }
+                  ],
+                  "NetUnitPrice": 100,
+                  "TotalCost": 100
+                }
+              }
+            ],
+            "PaymentDetails": [
+              {
+                "Installment": {
+                  "InstallmentDueDate": "2026-12-14",
+                  "PaymentTermsNote": "Pago al vencimiento."
+                }
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  }
+}
